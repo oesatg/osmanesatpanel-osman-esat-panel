@@ -28,16 +28,21 @@
         "uid": "trlxrdZVk"
       },
       "gridPos": {
-        "h": 8,
-        "w": 12,
+        "h": 10,
+        "w": 15,
         "x": 0,
         "y": 0
       },
       "id": 1,
       "options": {
+        "accentTheme": "blue",
+        "anomalyThreshold": 1.8,
+        "chartMode": "line",
         "seriesCountSize": "sm",
-        "showSeriesCount": false,
-        "text": "Default value of text input option"
+        "showAiInsights": true,
+        "showForecast": true,
+        "showSeriesCount": true,
+        "text": "API Latency Monitor (ms) — AI Anomaly Detection"
       },
       "targets": [
         {
@@ -47,10 +52,10 @@
           },
           "refId": "A",
           "scenarioId": "raw_frame",
-          "rawFrameContent": "[\n  {\n    \"columns\": [\n      {\n        \"text\": \"Time\",\n        \"type\": \"time\"\n      },\n      {\n        \"text\": \"Label\",\n        \"type\": \"string\"\n      },\n      {\n        \"text\": \"Value\",\n        \"type\": \"number\"\n      }\n    ],\n    \"rows\": [\n      [1609459200000, \"A\", 10],\n      [1609462800000, \"B\", 20],\n      [1609466400000, \"C\", 15],\n      [1609470000000, \"D\", 25],\n      [1609473600000, \"E\", 30]\n    ]\n  },\n{\n    \"columns\": [\n      {\n        \"text\": \"Time\",\n        \"type\": \"time\"\n      },\n      {\n        \"text\": \"Label\",\n        \"type\": \"string\"\n      },\n      {\n        \"text\": \"Value\",\n        \"type\": \"number\"\n      }\n    ],\n    \"rows\": [\n      [1609459200000, \"A\", 40],\n      [1609462800000, \"B\", 50],\n      [1609466400000, \"C\", 45],\n      [1609470000000, \"D\", 55],\n      [1609473600000, \"E\", 60]\n    ]\n  }\n]"
+          "rawFrameContent": "[\n  {\n    \"columns\": [\n      { \"text\": \"Time\", \"type\": \"time\" },\n      { \"text\": \"Label\", \"type\": \"string\" },\n      { \"text\": \"Value\", \"type\": \"number\" }\n    ],\n    \"rows\": [\n      [1734595200000, \"09:00\", 42],\n      [1734598800000, \"10:00\", 45],\n      [1734602400000, \"11:00\", 44],\n      [1734606000000, \"12:00\", 48],\n      [1734609600000, \"13:00\", 50],\n      [1734613200000, \"14:00\", 118],\n      [1734616800000, \"15:00\", 54],\n      [1734620400000, \"16:00\", 52],\n      [1734624000000, \"17:00\", 57],\n      [1734627600000, \"18:00\", 60]\n    ]\n  }\n]"
         }
       ],
-      "title": "Sample Panel Title",
+      "title": "Osman Esat Panel — Line Chart & AI Insights",
       "type": "osmanesatpanel-osmanesat-panel"
     },
     {
@@ -59,16 +64,21 @@
         "uid": "trlxrdZVk"
       },
       "gridPos": {
-        "h": 8,
-        "w": 12,
-        "x": 12,
+        "h": 10,
+        "w": 9,
+        "x": 15,
         "y": 0
       },
       "id": 2,
       "options": {
+        "accentTheme": "emerald",
+        "anomalyThreshold": 1.8,
+        "chartMode": "bar",
         "seriesCountSize": "sm",
-        "showSeriesCount": false,
-        "text": "Default value of text input option"
+        "showAiInsights": true,
+        "showForecast": false,
+        "showSeriesCount": true,
+        "text": "Empty Query Fallback Test"
       },
       "targets": [
         {
@@ -81,13 +91,49 @@
           "scenarioId": "no_data_points"
         }
       ],
-      "title": "Sample Panel Title",
+      "title": "Osman Esat Panel — No Data State",
+      "type": "osmanesatpanel-osmanesat-panel"
+    },
+    {
+      "datasource": {
+        "type": "grafana-testdata-datasource",
+        "uid": "trlxrdZVk"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 10
+      },
+      "id": 3,
+      "options": {
+        "accentTheme": "purple",
+        "anomalyThreshold": 1.8,
+        "chartMode": "summary",
+        "seriesCountSize": "md",
+        "showAiInsights": true,
+        "showForecast": true,
+        "showSeriesCount": true,
+        "text": "Executive KPI Summary Mode"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-testdata-datasource",
+            "uid": "db84e60d-b92a-4089-82cb-34842fb1754b"
+          },
+          "refId": "A",
+          "scenarioId": "raw_frame",
+          "rawFrameContent": "[\n  {\n    \"columns\": [\n      { \"text\": \"Time\", \"type\": \"time\" },\n      { \"text\": \"Label\", \"type\": \"string\" },\n      { \"text\": \"Value\", \"type\": \"number\" }\n    ],\n    \"rows\": [\n      [1734595200000, \"Mon\", 120],\n      [1734681600000, \"Tue\", 135],\n      [1734768000000, \"Wed\", 142],\n      [1734854400000, \"Thu\", 158],\n      [1734940800000, \"Fri\", 171],\n      [1735027200000, \"Sat\", 186]\n    ]\n  }\n]"
+        }
+      ],
+      "title": "Osman Esat Panel — KPI Summary View",
       "type": "osmanesatpanel-osmanesat-panel"
     }
   ],
   "refresh": "",
   "schemaVersion": 39,
-  "tags": [],
+  "tags": ["mis233", "ai-insights", "osman-esat-gurler"],
   "templating": {
     "list": []
   },
@@ -99,6 +145,6 @@
   "timezone": "",
   "title": "Provisioned osman esat panel dashboard",
   "uid": "a538aeff-5a8a-42a5-901c-938d896fdd6f",
-  "version": 1,
+  "version": 2,
   "weekStart": ""
 }

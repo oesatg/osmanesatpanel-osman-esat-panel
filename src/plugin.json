@@ -4,16 +4,25 @@
   "name": "Osman Esat Panel",
   "id": "osmanesatpanel-osmanesat-panel",
   "info": {
-    "keywords": ["panel"],
-    "description": "",
+    "keywords": ["panel", "analytics", "anomaly-detection", "ai", "forecast"],
+    "description": "Interactive Grafana panel plugin with responsive charts, hover/click inspection, and a client-side statistical AI anomaly & trend insight engine.",
     "author": {
-      "name": "Osman esat panel"
+      "name": "Osman Esat Gürler"
     },
     "logos": {
       "small": "img/logo.svg",
       "large": "img/logo.svg"
     },
-    "links": [],
+    "links": [
+      {
+        "name": "GitHub Repository",
+        "url": "https://github.com/oesatg/osmanesatpanel-osman-esat-panel"
+      },
+      {
+        "name": "Demo Video",
+        "url": "https://youtu.be/cwj_yAHwqiY"
+      }
+    ],
     "screenshots": [],
     "version": "%VERSION%",
     "updated": "%TODAY%"
